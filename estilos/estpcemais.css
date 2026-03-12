@@ -1,0 +1,30 @@
+@charset "UTF-8";
+
+section {
+
+    width: 950px;
+    height: 350px;
+
+}
+
+#imagem {
+
+    float: right;
+    width: 50%;
+    height: 100%;
+
+}
+
+#formulario {
+
+    float: right;
+    width: 50%;
+    height: 100%;
+
+}
+
+#formulario > p {
+
+    margin: 10px 0px;
+
+}

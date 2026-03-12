@@ -1,0 +1,27 @@
+@charset "UTF-8";
+
+section {
+
+    width: 250px;
+    height: 515px;
+    
+}
+
+#imagem {
+
+    height: 200px;
+
+}
+
+#formulario {
+
+    height: 315px;    
+    border-radius: 0px 0px 10px 10px;
+
+}
+
+#formulario p {
+
+    font-size: 0.9em;
+
+}
